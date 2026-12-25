@@ -1,6 +1,6 @@
 <div align="center">
 
-![Hồ Xuân Hùng](assets/header.svg)
+![Hồ Xuân Hùng](avt.jpg)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1200&color=374151&center=true&vCenter=true&width=600&lines=Xây+dựng+hệ+thống+backend+vững+chắc;Chia+sẻ+kiến+thức+mỗi+ngày;Viết+code+sạch,+dễ+bảo+trì)](https://git.io/typing-svg)
 
