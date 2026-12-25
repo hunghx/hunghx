@@ -1,39 +1,38 @@
 <div align="center">
 
-![Hồ Xuân Hùng](avt.jpg)
+[![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=HUNG%20HX&fontSize=58&fontColor=00FFA3&animation=fadeIn&fontAlignY=38&desc=Full-stack%20Developer%20%7C%20Inspiring%20Mentor&descAlignY=60&descSize=20)](https://github.com/hunghx)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1200&color=374151&center=true&vCenter=true&width=600&lines=Xây+dựng+hệ+thống+backend+vững+chắc;Chia+sẻ+kiến+thức+mỗi+ngày;Viết+code+sạch,+dễ+bảo+trì)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FFA3&center=true&vCenter=true&width=750&lines=Player+Status:+ONLINE;Main+Class:+Java+%7C+Spring+Boot+%7C+Microservices;Side+Class:+TypeScript+%7C+Python+%7C+DevOps;Mission:+Inspire+the+next+generation+of+developers)](https://git.io/typing-svg)
 
 </div>
 
 ---
 
-## Về tôi
-
-Tôi làm việc chủ yếu với hệ sinh thái **Java** và **Spring Boot**, xây dựng các hệ thống theo kiến trúc **Microservices**. Tôi tin rằng viết code tốt là viết code người khác đọc được, và mục tiêu của tôi là giúp nhiều người hơn trên hành trình học lập trình.
-
----
-
-## Tech Stack
+### 🎮 PLAYER STATS
 
 <div align="center">
 
-**Backend**
-![Java](https://img.shields.io/badge/Java-374151?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-374151?style=flat-square&logo=springboot&logoColor=white)
-![Python](https://img.shields.io/badge/Python-374151?style=flat-square&logo=python&logoColor=white)
+| Level | Class | Guild | Status |
+|:-:|:-:|:-:|:-:|
+| `99` | `Full-stack Developer` | `Tech Community` | `🟢 Online` |
 
-**Frontend**
-![JavaScript](https://img.shields.io/badge/JavaScript-374151?style=flat-square&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-374151?style=flat-square&logo=typescript&logoColor=white)
+</div>
 
-**Database**
-![MySQL](https://img.shields.io/badge/MySQL-374151?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-374151?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-374151?style=flat-square&logo=mongodb&logoColor=white)
+### ⚔️ SKILL TREE
 
-**DevOps**
-![Docker](https://img.shields.io/badge/Docker-374151?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-374151?style=flat-square&logo=git&logoColor=white)
+<div align="center">
+
+[![Skills](https://skillicons.dev/icons?i=java,spring,js,ts,python,nodejs,docker,kubernetes,git,github,linux,mysql,mongodb,postgres&perline=8&theme=dark)](https://skillicons.dev)
+
+**Backend:** Java · Spring Boot · Microservices · Python
+**Frontend:** JavaScript · TypeScript
+**Data:** MySQL · PostgreSQL · MongoDB
+**DevOps:** Docker · Linux · CI/CD
+
+</div>
+
+
+
+![Profile Views](https://komarev.com/ghpvc/?username=hunghx&color=00FFA3&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
